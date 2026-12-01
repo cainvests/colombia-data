@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-17T20:59:46Z",
-  "checked": "2026-11-30T08:34:01Z",
+  "updated": "2026-12-01T02:21:02Z",
+  "checked": "2026-12-01T02:21:02Z",
   "items": {
     "ipc": {
       "v": 6.29,
@@ -15,14 +15,14 @@
       "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc/ipc-informacion-tecnica"
     },
     "des": {
-      "v": 8.0,
-      "p": "2026-09",
-      "pub": "2026-10-30",
+      "v": 8.4,
+      "p": "2026-10",
+      "pub": "2026-11-30",
       "src": "DANE",
       "prev": 8.2,
       "pl": {
-        "es": "frente a sep 2025",
-        "en": "vs Sep 2025"
+        "es": "frente a oct 2025",
+        "en": "vs Oct 2025"
       },
       "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/mercado-laboral/empleo-y-desempleo"
     },
