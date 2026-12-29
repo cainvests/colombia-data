@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-01T02:21:02Z",
-  "checked": "2026-12-29T07:16:04Z",
+  "checked": "2026-12-29T20:02:54Z",
   "items": {
     "ipc": {
       "v": 6.29,
@@ -49,6 +49,6 @@
     "ipc": "error: ValueError: no encontré la inflación anual",
     "des": "ok",
     "pib": "ok",
-    "tpm": "error: TimeoutError: The read operation timed out"
+    "tpm": "error: ValueError: no encontré la tasa actual"
   }
 }
